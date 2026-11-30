@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SWE AI Digest — 2026-CW48</title>
+  <style>
+  body {
+    font-family: Georgia, serif;
+    max-width: 680px;
+    margin: 60px auto;
+    padding: 0 20px;
+    color: #222;
+    line-height: 1.7;
+  }
+  h1 { font-size: 1.3em; font-weight: normal; letter-spacing: 0.01em; }
+  h2 { font-size: 1.05em; margin-top: 2em; }
+  h3 { font-size: 1em; margin-bottom: 0.2em; }
+  a { color: #1a0dab; }
+  nav { margin: 1.5em 0; font-size: 0.9em; }
+  nav a { margin-right: 1.5em; color: #666; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  .meta { color: #888; font-size: 0.85em; }
+  hr { border: none; border-top: 1px solid #eee; margin: 2em 0; }
+  footer { margin-top: 4em; font-size: 0.8em; color: #aaa; border-top: 1px solid #eee; padding-top: 1.5em; line-height: 1.6; }
+  </style>
+</head>
+<body>
+
+  <h1>SWE AI Digest — 2026-CW48</h1>
+  <nav>
+    <a href="../index.html">Index</a>
+    <a href="../about.html">About</a>
+    <a href="../feed.xml">RSS</a>
+  </nav>
+  <hr>
+
+  <p class="meta">
+    2026-11-23 &ndash; 2026-11-29
+    &middot; 15 articles
+  </p>
+  <p>This digest period is defined by a single dominant theme: AI coding agents have crossed a threshold from experimental to operationally transformative. Multiple articles document concrete, large-scale deployments — Ladybird porting 25,000 lines of C++ to Rust in two weeks, Anthropic rewriting its Python API in Rust with Claude&#39;s help, and engineers at diverse companies reporting dramatic productivity shifts. The emerging consensus, articulated most explicitly by Simon Willison, is that software development has fundamentally changed: if something can be clearly imagined, frontier models can build it.
+
+Alongside these productivity gains, a cluster of critical concerns surfaces. Gergely Orosz&#39;s essay roundup and Armin Ronacher&#39;s cautionary fictional case study both highlight structural risks — collapsing code review culture, eroding engineer comprehension, workforce reductions that may undermine competitive moats, and professional identity under pressure. A secondary thread questions cultural costs: the detectable homogenization of AI-generated voice across professional communication.
+
+On the model architecture front, GLM 5.4&#39;s looped transformer design signals ongoing innovation in parameter-efficient scaling. And broader reflections — on AI unlocking new mathematical frontiers and autonomously solving archival mysteries — suggest practitioners are beginning to reckon with impacts well beyond software engineering itself.</p>
+  <hr>
+
+  
+  <h2>Simon Willison</h2>
+  
+  <p class="meta">Co-creator of the Django web framework and independent developer whose blog is arguably the highest-volume, most rigorous public writing on LLMs from a practitioner&#39;s perspective.</p>
+  
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/23/ladybird/">Ladybird&#39;s first alpha release</a>
+    <span class="meta">(2026-11-23)</span>
+  </h3>
+  
+  <p>Simon Willison covers Ladybird&#39;s first alpha browser release, highlighting how the project has aggressively leveraged AI coding agents to accelerate development — including porting 25,000 lines of C++ to Rust in two weeks using Claude Code and Codex, and gaining over 75,000 new web-platform-test passes in five days by pointing agents at failing tests. This case study offers a concrete, large-scale example of coding agents driving measurable engineering output on a complex, real-world open-source project.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/23/datasette-charts/">datasette-charts 0.1a0</a>
+    <span class="meta">(2026-11-23)</span>
+  </h3>
+  
+  <p>Simon Willison describes using Claude (an LLM) to rapidly prototype a new Datasette charting plugin, turning a year-old idea into a full release in a single session. The article illustrates how AI coding agents can accelerate plugin development from concept to shippable alpha. It serves as a practical example of an experienced engineer leveraging LLM-assisted coding to overcome long-standing implementation inertia.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/23/glm-54/">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a>
+    <span class="meta">(2026-11-23)</span>
+  </h3>
+  
+  <p>Simon Willison covers the release of GLM 5.4 from Chinese AI lab Z.ai, notable for being the first model to use a looped transformer architecture — where weight-shared layers run multiple iterations per forward pass, increasing effective depth without adding parameters. He notes this is an emerging trend, citing Inkling 2 Mini as a concurrent example. Willison also documents hands-on API access and plugin development, relevant to engineers evaluating new LLM tooling.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/24/datasette-charts/">datasette-charts 0.2a0</a>
+    <span class="meta">(2026-11-24)</span>
+  </h3>
+  
+  <p>Simon Willison demonstrates a new integration between his datasette-charts plugin and Datasette Agent, an AI chat interface that can generate charts from natural language prompts. The agent uses underlying chart suggestion and generation tools, and can observe context changes in the UI — such as a user switching charts — to describe updated content. This showcases a practical agentic workflow where an LLM drives data visualization through tool use and environmental awareness.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/24/datasette-agent/">datasette-agent 0.7a1</a>
+    <span class="meta">(2026-11-24)</span>
+  </h3>
+  
+  <p>Simon Willison releases datasette-agent 0.7a1, a minor update to his AI chat agent plugin for Datasette. The release improves iframe side-panel navigation via fragment hashes, enabling deeper integration with other Datasette plugins that manage state through URL fragments. This is relevant as a real-world example of iterative agent/tool integration work in a developer-facing AI product.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/24/astra-historical-mystery/">GPT 6.2 Astra Solves a Historical Mystery</a>
+    <span class="meta">(2026-11-24)</span>
+  </h3>
+  
+  <p>Simon Willison highlights a case study in which GPT-6.2 Astra autonomously solved a historical archival mystery in 22 minutes, identifying the creator of an 1808 sketchbook by reasoning over publicly available sources and predicting the existence of a confirming document. History professor Mark Humphries reflects that agentic AI systems may soon trigger a &#34;crisis of confidence&#34; in the humanities, though he argues historians—unlike mathematicians—retain an irreplaceable role in reinterpreting the past through a human lens.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/">Three LLM inflection points in twelve months</a>
+    <span class="meta">(2026-11-24)</span>
+  </h3>
+  
+  <p>Simon Willison identifies three major LLM capability inflection points over the past year: coding agents becoming reliably useful (Claude Opus 4.5, late 2025), the emergence of &#34;Fable class&#34; models capable of autonomous multi-step problem-solving (mid-2026), and frontier models gaining genuine 3D spatial and game-design competence (fall 2026). He argues that software development has fundamentally transformed — he no longer expects to write most code by hand — and that if a piece of software can be clearly imagined and described, current frontier models can build it.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/25/scott-aaronson/">Quoting Scott Aaronson</a>
+    <span class="meta">(2026-11-25)</span>
+  </h3>
+  
+  <p>Simon Willison quotes Scott Aaronson arguing that AI (specifically LLMs) is unlocking not isolated mathematical breakthroughs but an entirely new continent of mathematical truth, comparable to the invention of the microscope or telescope. For software engineers, this signals that AI&#39;s impact on formal reasoning and complexity theory may be far deeper and more transformative than previously anticipated.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/26/jack-despain-zhou/">Quoting Jack Despain Zhou</a>
+    <span class="meta">(2026-11-26)</span>
+  </h3>
+  
+  <p>Simon Willison quotes Jack Despain Zhou&#39;s critique of a pervasive &#34;de-individualization&#34; driven by AI, where Claude&#39;s voice is detectable across YouTube, conference talks, and professional email pitches. The observation highlights a cultural and professional concern for software engineers: as LLM-generated content saturates communication channels, authenticity and individual voice are eroding, raising questions about the real-world costs of widespread AI adoption.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/27/datasette-charts/">datasette-charts 0.4a0</a>
+    <span class="meta">(2026-11-27)</span>
+  </h3>
+  
+  <p>Simon Willison used Claude Opus 5.5 to build an experimental plugin for datasette-charts, specifically to stress-test the plugin hook API for defining new chart types. The AI&#39;s attempts surfaced friction points in the design, which were then addressed in this release — a practical example of using AI-generated code as a feedback mechanism for API ergonomics.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/27/datasette-mcp/">datasette-mcp 0.4</a>
+    <span class="meta">(2026-11-27)</span>
+  </h3>
+  
+  <p>Simon Willison releases datasette-mcp 0.4, a compatibility fix for the Model Context Protocol (MCP) plugin for Datasette, updated to work with Datasette 1.0a44. MCP is an emerging standard for connecting AI models to external tools and data sources, making this plugin relevant to engineers building AI-integrated data workflows.</p>
+  
+  <h3>
+    <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Code-driven AI illustrations are more useful than images from dedicated image models</a>
+    <span class="meta">(2026-11-28)</span>
+  </h3>
+  
+  <p>Simon Willison argues that frontier LLMs generating images through code (SVG, HTML Canvas, Blender scripts, etc.) are now superior to dedicated image models like DALL-E or Midjourney for most practical design tasks, because the outputs are editable, composable, and free from bitmap artifacts. He demonstrates this with Gemini 4 Neon producing an SVG poster via iterative prompting in AI Studio. This matters to engineers because it reframes visual asset generation as a coding-agent capability rather than a specialty model requirement — with direct implications for tooling choices and workflow design.</p>
+  
+  
+  <h2>Gergely Orosz</h2>
+  
+  <p class="meta">Former engineer at Uber and Skype, author of The Software Engineer&#39;s Guidebook, and publisher of The Pragmatic Engineer — the most sustained newsletter coverage of AI&#39;s impact on engineering jobs.</p>
+  
+  
+  <h3>
+    <a href="https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge">The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)</a>
+    <span class="meta">(2026-11-24)</span>
+  </h3>
+  
+  <p>Gergely Orosz curates winning essays from a competition examining how AI has transformed software engineering since late 2025, covering topics like the collapse of code review culture, non-engineers shipping production code, and engineers reorienting toward &#34;machinist&#34;-style oversight roles. Contributors from companies like HoneyBook, PostHog, and Devolutions provide data-backed accounts of dramatic productivity shifts alongside new quality and comprehension risks. The collection offers software engineers a candid, ground-level view of how AI-native workflows are reshaping team structures, practices, and professional identity.</p>
+  
+  <h3>
+    <a href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in">How Anthropic builds software in 2026 with Katelyn Lesse</a>
+    <span class="meta">(2026-11-25)</span>
+  </h3>
+  
+  <p>Gergely Orosz interviews Anthropic&#39;s platform engineering lead Katelyn Lesse about how AI is reshaping software development inside Anthropic in 2026 — covering agentic code review, Claude-first oncall, AI-assisted onboarding, and the Python-to-Rust API rewrite completed largely with Claude&#39;s help. Key shifts include replacing traditional coding interviews with agent-based exercises, rendering &#34;time-to-completion&#34; meaningless for promotions, and engineers reviewing only ~20% of AI-generated code. The episode offers a concrete, practitioner-level view of how frontier AI labs are restructuring engineering workflows around agents.</p>
+  
+  
+  <h2>Armin Ronacher</h2>
+  
+  <p class="meta">Austrian open-source developer, creator of Flask and Jinja2, and a prolific contributor to the Python and Rust ecosystems with a thoughtful voice on developer tooling.</p>
+  
+  
+  <h3>
+    <a href="https://lucumr.pocoo.org/2026/11/28/bob/">Bob’s Company</a>
+    <span class="meta">(2026-11-28)</span>
+  </h3>
+  
+  <p>Ronacher uses a fictional case study of a small software business owner who, energized by AI coding tools (Claude, Codex), laid off 13 of 16 engineers and now relies on a skeleton crew to review AI-generated PRs. The piece warns that the same AI lowering a company&#39;s engineering headcount also erodes its competitive moat, inviting new entrants — and that the remaining engineers, demotivated, may simply leave. It&#39;s a cautionary illustration of how AI-driven workforce decisions can simultaneously threaten the business itself.</p>
+  
+  
+
+  
+
+  <footer>
+    This digest tracks what a curated list of leading software engineers are publicly
+    writing about AI &mdash; its impact on the profession, how they use it, and where
+    they think it is going.<br><br>
+    All content belongs to the original authors. Links to source articles are always
+    included. Summaries and bios are AI-generated and may contain inaccuracies.
+  </footer>
+
+  <!-- 100% privacy-first analytics -->
+  <script data-collect-dnt="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif?collect-dnt=true" alt="" referrerpolicy="no-referrer-when-downgrade"/></noscript>
+
+</body>
+</html>
