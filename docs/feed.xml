@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:00:16 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
+      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+      <author>Simon Willison</author>
+      <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+      <description>Simon Willison argues that while coding agents have largely automated the act of writing code, deep engineering skills remain essential for evaluating trade-offs, ensuring security and performance, and directing AI tools effectively. He reflects on shifting career dynamics — framing the engineer's role as now closer to management — and revisits predictions about AI's impact on junior vs. mid-career engineers. The episode also touches on prompt injection risks, recursive self-improvement, and speed as the defining trend for 2027.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
+    </item>
     <item>
       <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
       <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
