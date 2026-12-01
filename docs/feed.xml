@@ -6,9 +6,25 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:00:22 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Inside Ramp's AI Transformation</title>
+      <link>https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Tue, 01 Dec 2026 16:17:11 +0000</pubDate>
+      <description>Gergely Orosz details how fintech company Ramp rebuilt its engineering workflows around AI, covering seven key decisions including building in-house infra (model router, agentic runtime, coding agent), investing in quality gates before deploying agents, and enabling non-engineers to build with AI tools. Notable outcomes include 99% developer adoption of their internal coding agent Inspect, a 30% reduction in AI spend via smart model routing, and AI-automated bug fixes triggered directly from CI failures and production incidents. The piece offers a rare, granular case study of AI-driven engineering transformation at a regulated-industry company, with candid notes on what didn't work.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation</guid>
+    </item>
+    <item>
+      <title>Quoting Josh Dunsterville</title>
+      <link>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</link>
+      <author>Simon Willison</author>
+      <pubDate>Tue, 01 Dec 2026 16:10:18 +0000</pubDate>
+      <description>Josh Dunsterville satirizes the chaotic corporate rebranding surrounding AI developer tools, specifically mocking the renaming of Cursor to "Grok Build" under xAI/SpaceX's tangled corporate structure. The quip highlights the increasingly confusing landscape of AI coding tools and their ownership, a signal of rapid consolidation and corporate maneuvering relevant to engineers choosing and tracking these platforms.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/josh-dunsterville/</guid>
+    </item>
     <item>
       <title>Week Progress</title>
       <link>https://simonwillison.net/2026/Nov/30/week-progress/</link>
