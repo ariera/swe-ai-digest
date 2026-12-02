@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:00:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:00:17 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>How Ramp builds with AI</title>
+      <link>https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Wed, 02 Dec 2026 16:56:36 +0000</pubDate>
+      <description>Gergely Orosz interviews Ramp's CTO and Head of Applied AI about how the fintech company has gone AI-native: building its own coding agent (Inspect), model router, and agent platform (Laminar), while experimenting with fully autonomous PRs deploying to production without human review. Key engineering insights include cost optimization via flex-pricing tiers, abandoning fine-tuning as a strategy, and replacing local dev environments with cloud-based AI-driven setups for all new hires.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai</guid>
+    </item>
     <item>
       <title>Inside Ramp's AI Transformation</title>
       <link>https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation</link>
