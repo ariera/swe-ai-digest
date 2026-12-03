@@ -6,9 +6,25 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:00:20 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>The Pulse: Is Amazon’s writing culture collapsing because of AI?</title>
+      <link>https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Thu, 03 Dec 2026 17:49:30 +0000</pubDate>
+      <description>Gergely Orosz examines how AI-generated "six-pager" documents are eroding Amazon's long-standing writing and thinking culture, spawning the internal term "AI;DR" (AI; Didn't Read). Drawing on a former Amazon Principal Engineer's account, the article argues that AI outsourcing of document creation undermines critical thinking, trust, and decision quality. For engineers, it raises broader questions about how AI tool adoption can quietly hollow out institutional practices that depend on human cognitive effort.</description>
+      <guid isPermaLink="true">https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/</guid>
+    </item>
+    <item>
+      <title>The Pulse: new gig offers devs $150-$250p/h to train AI models</title>
+      <link>https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Thu, 03 Dec 2026 17:20:57 +0000</pubDate>
+      <description>Orosz reports on a growing gig economy trend where companies like Mercor and G2i are paying developers $150–$250/hour to review AI-generated code, signaling rising demand for expert human oversight of AI output. The piece also covers JetBrains layoffs amid speculation that IDEs are fading, a Google account ban triggered by an AI product signup, and other AI industry developments. Together, these items illustrate how AI is reshaping developer workflows, tooling, and job opportunities.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150</guid>
+    </item>
     <item>
       <title>Quoting Matthew Prince</title>
       <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
