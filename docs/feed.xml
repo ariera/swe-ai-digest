@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:00:18 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Quoting Matthew Prince</title>
+      <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
+      <author>Simon Willison</author>
+      <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
+      <description>Cloudflare CEO Matthew Prince, in a joint statement with major tech firms including Amazon, Anthropic, Apple, Google, Microsoft, and OpenAI, warns that the threat to current encryption from AI (and quantum computing) is urgent and real. He urges an immediate transition to post-quantum cryptographic standards, framing the issue as "post-AI" as much as post-quantum. This signals a looming, industry-wide security concern that software engineers working with encrypted systems need to act on now.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/matthew-prince/</guid>
+    </item>
     <item>
       <title>How Ramp builds with AI</title>
       <link>https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai</link>
