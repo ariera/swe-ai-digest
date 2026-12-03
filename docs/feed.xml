@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:00:15 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title />
+      <link>https://avdi.codes/196233-2/</link>
+      <author>Avdi Grimm</author>
+      <pubDate>Thu, 03 Dec 2026 20:27:47 +0000</pubDate>
+      <description>Grimm quotes Rachel Laycock's observation that experienced developers are cautious about agentic AI development not out of timidity, but because they recognize genuinely uncharted territory. The argument reframes senior engineer skepticism as a valuable signal rather than resistance to change. For software engineers, this suggests that wariness toward AI agents is a reasonable, informed stance — and that those engineers should be shaping how agentic workflows evolve.</description>
+      <guid isPermaLink="true">https://avdi.codes/196233-2/</guid>
+    </item>
     <item>
       <title>The Pulse: Is Amazon’s writing culture collapsing because of AI?</title>
       <link>https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/</link>
