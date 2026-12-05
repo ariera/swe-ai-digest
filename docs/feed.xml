@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:00:17 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Fragments: December  5</title>
+      <link>https://martinfowler.com/fragments/2026-12-05.html</link>
+      <author>Martin Fowler</author>
+      <pubDate>Sat, 05 Dec 2026 14:40:00 +0000</pubDate>
+      <description>Fowler's December fragments cover several AI-relevant threads: a practitioner's use of an "Interrogatory LLM" with careful domain modeling and ubiquitous language for prompting; a warning that AI-driven complexity is accelerating systemic software decoherence; advice that effective agentic engineering requires bespoke, context-specific harnesses rather than generic ones; economic analysis suggesting the AI investment bubble may deflate without causing a broad recession; and a critique of AI doom-cycle hype with a call for regulatory accountability.</description>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-05.html</guid>
+    </item>
     <item>
       <title>Quoting Lawrence Lessig</title>
       <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
