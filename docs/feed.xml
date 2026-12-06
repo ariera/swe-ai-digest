@@ -6,9 +6,25 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:00:18 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <author>Simon Willison</author>
+      <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
+      <description>Simon Willison introduces Datasette Agent, an AI assistant built into the Datasette tool that enables natural-language querying and exploration of SQLite databases. The demo highlights integration with Datasette Charts, including using the agent to annotate visualizations with AI-generated explanations. This showcases a practical pattern of embedding LLM-powered agents directly into data tooling for analyst and engineering workflows.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
+    </item>
+    <item>
+      <title>datasette-llm 0.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <author>Simon Willison</author>
+      <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
+      <description>Simon Willison releases datasette-llm 0.2a0, which integrates LLM tooling directly into the Datasette CLI via a new `datasette llm` sub-command. This resolves a practical workflow friction where installing Datasette via Homebrew or `uv tool install` left the `llm` binary off the user's `$PATH`. The update simplifies API key configuration and tightens the connection between the Datasette Agent and LLM ecosystems.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
+    </item>
     <item>
       <title>Quoting Joint statement from OpenAI and Anthropic</title>
       <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
