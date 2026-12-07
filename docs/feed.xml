@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:00:19 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>LLM UI Smells &amp; How to Avoid Them</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
+      <author>Simon Willison</author>
+      <pubDate>Mon, 07 Dec 2026 05:33:18 +0000</pubDate>
+      <description>Simon Willison highlights a collection of recognizable UI anti-patterns ("smells") that emerge when using LLMs like Claude for interface design — such as ALL CAPS eyebrow headings, unsolicited privacy copy, and marketing-style prose. The referenced Gist is structured as a prompt to be fed into an agent for automated UI audits. This matters to engineers using AI-assisted front-end development, as it surfaces concrete pitfalls and a practical mitigation technique.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm-ui-smells/</guid>
+    </item>
     <item>
       <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
       <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
