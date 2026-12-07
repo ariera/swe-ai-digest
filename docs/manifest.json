@@ -1,5 +1,13 @@
 [
   {
+    "cw": "2026-CW49",
+    "period_start": "2026-11-30",
+    "period_end": "2026-12-06",
+    "articles_count": 15,
+    "summary_short": "This digest period reveals several converging themes in how software engineers are engaging with AI.\n\nThe most prominent trend is AI-native engineering transformation: Ramp's detailed case studies ill\u2026",
+    "page": "digests/2026-CW49.html"
+  },
+  {
     "cw": "2026-CW48",
     "period_start": "2026-11-23",
     "period_end": "2026-11-29",
