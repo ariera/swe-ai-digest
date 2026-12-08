@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:00:18 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <author>Simon Willison</author>
+      <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
+      <description>Simon Willison demonstrates two major additions to his LLM CLI tool: reasoning token support (displayed and logged from compatible models) and a new `llm openai endpoint` command for querying any OpenAI-compatible API in a single command, including local models via llama-server. He also previews a datasette-llm interface for managing model availability. These updates lower the barrier to running and experimenting with local and hosted LLMs from the command line.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm/</guid>
+    </item>
     <item>
       <title>A web app for running live transcription through Cohere Transcribe 2</title>
       <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
@@ -16,6 +24,14 @@
       <pubDate>Mon, 07 Dec 2026 21:46:56 +0000</pubDate>
       <description>Simon Willison demonstrates a vibe-coding workflow using Claude Opus 5.5 and Claude Code Remote Control — operated entirely from his phone — to build a live transcription web app for Cohere's newly released, Apache 2.0-licensed Transcribe 2 speech-to-text models. Claude devised a workaround for the lack of native streaming support by detecting audio pauses and iteratively reprocessing growing audio clips. The example illustrates how AI coding agents can accelerate exploratory tool-building around newly released models.</description>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
+    </item>
+    <item>
+      <title>datasette-llm 0.3a0</title>
+      <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
+      <author>Simon Willison</author>
+      <pubDate>Mon, 07 Dec 2026 07:03:41 +0000</pubDate>
+      <description>Simon Willison releases datasette-llm 0.3a0, adding admin controls for LLM model management within the Datasette ecosystem. A new permission allows administrators to set default models per purpose and configure allow/block lists via a UI, with changes tracked in an audit log. This matters to engineers building LLM-powered data tools who need governance controls over which models are used.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/datasette-llm-2/</guid>
     </item>
     <item>
       <title>LLM UI Smells &amp; How to Avoid Them</title>
