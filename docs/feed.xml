@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:00:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:00:16 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Earshot: speech to text that stays on your device</title>
+      <link>https://simonwillison.net/2026/Dec/8/earshot/</link>
+      <author>Simon Willison</author>
+      <pubDate>Tue, 08 Dec 2026 22:38:00 +0000</pubDate>
+      <description>Simon Willison highlights Earshot, a browser-based speech-to-text tool that runs entirely on-device using a quantized (4-bit ONNX) version of Cohere's Transcript 2 Nano model, shrunk from 933MB to ~290MB. The port was assisted by Claude (Opus 5.5), enabling real-time transcription in Mobile Safari without server-side processing — a notable example of AI-assisted development enabling privacy-preserving, edge-deployable ML.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/earshot/</guid>
+    </item>
     <item>
       <title>Quoting Anthropic</title>
       <link>https://simonwillison.net/2026/Dec/8/anthropic/</link>
