@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:00:17 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>What’s a “software factory” anyway?</title>
+      <link>https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Tue, 08 Dec 2026 16:59:28 +0000</pubDate>
+      <description>Gergely Orosz traces the evolution of the "software factory" concept—from its 1960s origins through modern CI/CD—to its resurgence in 2026 as companies like OpenAI, Ramp, Stripe, and Uber integrate agentic AI systems into their development lifecycles. He examines early agentic patterns like "Ralph loops," emerging vendors selling configurable software factories, and counterarguments that rigorous engineering practices (static analysis, formal methods) matter more than the "factory" framing. The piece helps engineers understand both the hype and historical context behind AI-driven autonomous software development pipelines.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory</guid>
+    </item>
     <item>
       <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
       <link>https://simonwillison.net/2026/Dec/7/llm/</link>
