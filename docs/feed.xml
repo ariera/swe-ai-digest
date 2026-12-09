@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:00:17 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Building a bare-metal cloud provider with 48 people: Railway</title>
+      <link>https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Wed, 09 Dec 2026 16:27:02 +0000</pubDate>
+      <description>Railway CEO Jake Cooper reveals that 70% of Railway's users are now AI agents (up from 5% in January), fundamentally reshaping how the platform is used and designed. The article also covers Railway's use of AI agents paired with formal verification (TLA+, Antithesis) to build a custom distributed filesystem in Rust, unlimited AI spending for engineers, and Jake's view that AI is compressing system design lifecycles from 18 months to 6–9 months while raising the bar for testing.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider</guid>
+    </item>
     <item>
       <title>Earshot: speech to text that stays on your device</title>
       <link>https://simonwillison.net/2026/Dec/8/earshot/</link>
