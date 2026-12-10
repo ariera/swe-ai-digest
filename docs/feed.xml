@@ -6,7 +6,7 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:00:19 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
     <item>
@@ -16,6 +16,22 @@
       <pubDate>Wed, 09 Dec 2026 23:56:27 +0000</pubDate>
       <description>Simon Willison demonstrates `datasette-llama-server`, a new plugin that integrates local LLMs (Qwen 3.5 4B and Qwen 4 35B-A3B) into Datasette via llama.cpp, enabling fully offline data exploration, question-answering, and custom dashboard generation through Datasette Agent and Datasette Apps. This showcases a practical pattern for embedding local AI agents directly into data tooling workflows without cloud dependencies.</description>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
+    </item>
+    <item>
+      <title>datasette-llama-server-mac 1.1.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</link>
+      <author>Simon Willison</author>
+      <pubDate>Wed, 09 Dec 2026 22:58:54 +0000</pubDate>
+      <description>Simon Willison releases a Datasette plugin that bundles a precompiled macOS binary of llama-server from llama.cpp, enabling a single `uvx` command to spin up a full local AI stack (Datasette + Datasette Agent + llama-server). The plugin lowers the barrier to running local LLMs by packaging the setup into a one-liner, relevant to engineers exploring local model inference and AI-integrated tooling.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</guid>
+    </item>
+    <item>
+      <title>datasette-llama-server 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</link>
+      <author>Simon Willison</author>
+      <pubDate>Wed, 09 Dec 2026 22:49:53 +0000</pubDate>
+      <description>Simon Willison releases datasette-llama-server, a Datasette plugin that manages a llama-server subprocess to serve local GGUF models from Hugging Face via an OpenAI-compatible API. The plugin adds a UI for loading and installing models directly within Datasette. This matters to engineers interested in self-hosted LLM tooling and integrating local inference into existing developer workflows.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/datasette-llama-server/</guid>
     </item>
     <item>
       <title>Building a bare-metal cloud provider with 48 people: Railway</title>
