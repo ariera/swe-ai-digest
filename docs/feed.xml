@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:00:15 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
+      <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
+      <author>Simon Willison</author>
+      <pubDate>Wed, 09 Dec 2026 23:56:27 +0000</pubDate>
+      <description>Simon Willison demonstrates `datasette-llama-server`, a new plugin that integrates local LLMs (Qwen 3.5 4B and Qwen 4 35B-A3B) into Datasette via llama.cpp, enabling fully offline data exploration, question-answering, and custom dashboard generation through Datasette Agent and Datasette Apps. This showcases a practical pattern for embedding local AI agents directly into data tooling workflows without cloud dependencies.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
+    </item>
     <item>
       <title>Building a bare-metal cloud provider with 48 people: Railway</title>
       <link>https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider</link>
