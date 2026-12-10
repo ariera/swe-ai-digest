@@ -6,9 +6,25 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:00:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:00:22 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>The Pulse: new gig offers devs $150-$250/hour to train AI models</title>
+      <link>https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Thu, 10 Dec 2026 17:39:13 +0000</pubDate>
+      <description>Gergely Orosz reports on a growing market where AI labs and vendors (Mercor, Scale AI, G2i, etc.) are paying senior/staff+ engineers $150–250/hour to perform RLHF tasks — rating coding agent outputs, building evals, and constructing RL environments — to improve frontier models. The piece details how vendors like G2i have crossed $100M in revenue selling these datasets to multiple labs, while one dev has earned $400K across three vendors. Orosz notes the work is temporary and self-undermining: developers are explicitly training models to replace their own coding expertise.</description>
+      <guid isPermaLink="true">https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/</guid>
+    </item>
+    <item>
+      <title>The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models?</title>
+      <link>https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Thu, 10 Dec 2026 17:36:16 +0000</pubDate>
+      <description>Gergely Orosz covers several AI-related developments: Anthropic and Microsoft appear to be lobbying for regulation (via the TRACE bill) that could restrict capable open-source AI models, potentially threatening their growing market share; there are vague but alarming reports that Anthropic and OpenAI may have made a breakthrough that could break P-256 elliptic curve cryptography, spurring urgency around post-quantum migration; and Minecraft creator Notch has reversed his AI skepticism after firsthand experience with AI coding tools. These stories collectively touch on AI regulation, security implications for engineers, and shifting practitioner sentiment toward AI-assisted development.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft</guid>
+    </item>
     <item>
       <title>Quoting Claude Model 4</title>
       <link>https://simonwillison.net/2026/Dec/10/claude-model-4/</link>
