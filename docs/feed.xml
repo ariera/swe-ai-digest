@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:00:16 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Debugging Routers</title>
+      <link>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</link>
+      <author>Armin Ronacher</author>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Armin Ronacher describes using an AI terminal agent (Pi) to troubleshoot networking equipment, including extracting hidden ISP credentials from a router's HTML page and diagnosing a UI bug caused by invisible form inputs. He also shares a practical workaround — USB tethering via iPhone — to keep the agent connected to the internet while it manipulates local network settings. The piece illustrates a concrete, real-world workflow where AI agents handle low-motivation sysadmin tasks more effectively than manual effort.</description>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/12/debugging-routers/</guid>
+    </item>
     <item>
       <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
       <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
