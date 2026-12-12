@@ -6,9 +6,25 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:00:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:00:20 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
+      <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
+      <author>Simon Willison</author>
+      <pubDate>Fri, 11 Dec 2026 23:52:35 +0000</pubDate>
+      <description>Simon Willison demonstrates how the datasette-graphql plugin now integrates with Datasette Agent, enabling AI-assisted construction of GraphQL queries against SQLite databases. The walkthrough shows GPT-6.3 Astra autonomously devising a workaround for a schema denormalization issue, illustrating how AI agents can assist developers in query authoring and debugging within data tooling workflows.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</guid>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra</title>
+      <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
+      <author>Simon Willison</author>
+      <pubDate>Fri, 11 Dec 2026 22:30:41 +0000</pubDate>
+      <description>Simon Willison covers the release of GPT-6.3 Astra, OpenAI's latest flagship model, highlighting its strong benchmark performance relative to Gemini 4 Neon and Claude Fable 5.2 at significantly lower token cost. Notable for API users and ChatGPT subscribers, OpenAI is tripling usage limits and increasing serving speeds by 25%. The cost-efficiency angle — matching or beating rivals at a fraction of output tokens — is a key practical consideration for engineers choosing frontier models.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/gpt-63-astra/</guid>
+    </item>
     <item>
       <title>The Pulse: new gig offers devs $150-$250/hour to train AI models</title>
       <link>https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/</link>
