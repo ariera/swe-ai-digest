@@ -6,7 +6,7 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:00:15 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
     <item>
@@ -16,6 +16,14 @@
       <pubDate>Tue, 15 Dec 2026 17:37:25 +0000</pubDate>
       <description>Charlie Cheever built Exact, a new cross-platform framework and programming language (Contract) designed specifically for AI agents, largely solo in three months — a task that would have taken a team years pre-AI. The article details his "Linked Literate Programming" methodology, where markdown spec documents serve as the true source code that agents implement, and a fleet of 19 machines running agents continuously across six platforms. It challenges conventional wisdom that new languages can't work with AI agents, and illustrates how agentic workflows are reshaping software architecture, development pace, and human-vs-agent division of labor.</description>
       <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/exact-deepdive</guid>
+    </item>
+    <item>
+      <title>Ask HN: How do I stop getting dumber</title>
+      <link>https://simonwillison.net/2026/Dec/15/hn-50906511/</link>
+      <author>Simon Willison</author>
+      <pubDate>Tue, 15 Dec 2026 15:58:40 +0000</pubDate>
+      <description>Simon Willison argues that AI can accelerate learning across the stack if used thoughtfully, citing his own practice of using AI to generate interactive explainers on new topics. The broader point — rooted in advice from Brad Fitzpatrick and Joel Spolsky's "Leaky Abstractions" — is that deep, curiosity-driven learning remains essential for engineers, and AI is a tool to amplify that habit rather than replace it.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/hn-50906511/</guid>
     </item>
     <item>
       <title>Fragments: December 15</title>
