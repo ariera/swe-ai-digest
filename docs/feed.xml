@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:16 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Quoting Sarah Drasner</title>
+      <link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
+      <author>Simon Willison</author>
+      <pubDate>Mon, 14 Dec 2026 23:01:10 +0000</pubDate>
+      <description>Sarah Drasner argues that AI has revitalized the case for WebAssembly by reducing toolchain friction and generating new demand for fast, portable sandboxes — particularly for executing agent-generated code. She contends that WASM is now viable for teams without large platform engineering resources, making it newly relevant for plugin systems, edge compute, and AI agent architectures.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sarah-drasner/</guid>
+    </item>
     <item>
       <title>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</title>
       <link>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</link>
