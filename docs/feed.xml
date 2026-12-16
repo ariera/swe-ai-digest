@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:00:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:00:16 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Building AI agents with Angie Jones</title>
+      <link>https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Wed, 16 Dec 2026 17:06:32 +0000</pubDate>
+      <description>Gergely Orosz interviews Angie Jones, VP at the Agentic AI Foundation and Goose maintainer, who shares that Block's 95% AI adoption rate didn't improve shipping velocity until engineers moved beyond autocomplete to delegating full tasks to agents. The conversation covers a five-level AI maturity model, agentic primitives (loop, model, tools, context, memory), MCP's origins at Block, agent security red-teaming, and the prediction that hands-on agent-building experience will replace coding interviews as a key hiring signal.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones</guid>
+    </item>
     <item>
       <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
       <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link>
