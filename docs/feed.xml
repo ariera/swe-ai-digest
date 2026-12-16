@@ -6,9 +6,33 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:00:22 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
+      <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link>
+      <author>Simon Willison</author>
+      <pubDate>Tue, 15 Dec 2026 23:54:07 +0000</pubDate>
+      <description>Simon Willison demonstrates integrating Fly.io's Sprites 2.0 sandboxing product into Datasette Agent, enabling safe execution of arbitrary code for tasks like data import and cleanup that go beyond SQL. He introduces a new plugin, `datasette-agent-sandbox-sprites`, as the first backend for a planned general sandboxing abstraction. This matters to engineers building AI agents that need secure, isolated code execution environments.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</guid>
+    </item>
+    <item>
+      <title>datasette-agent-sandbox-sprites 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</link>
+      <author>Simon Willison</author>
+      <pubDate>Tue, 15 Dec 2026 22:58:14 +0000</pubDate>
+      <description>Simon Willison announces a new plugin for Datasette Agent that enables agent sessions to execute code inside a secure sandbox powered by Fly's Sprites 2.0. This is relevant to engineers building or evaluating AI agent architectures, as sandboxed code execution is a key safety and reliability concern when deploying autonomous agents.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</guid>
+    </item>
+    <item>
+      <title>datasette-agent-sandbox 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/</link>
+      <author>Simon Willison</author>
+      <pubDate>Tue, 15 Dec 2026 22:50:58 +0000</pubDate>
+      <description>Simon Willison releases datasette-agent-sandbox 0.1a0, a foundational abstraction layer for sandboxing AI agents within the Datasette ecosystem, currently powering the datasette-agent-sandbox-sprites plugin. The release signals active development of agent tooling infrastructure, relevant to engineers building or evaluating sandboxed AI agent architectures.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/</guid>
+    </item>
     <item>
       <title>One dev, a new language, three months: the story of Exact</title>
       <link>https://newsletter.pragmaticengineer.com/p/exact-deepdive</link>
