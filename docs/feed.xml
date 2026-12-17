@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:00:15 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Owning the story and outsourcing visuals to AI</title>
+      <link>https://martinfowler.com/articles/never-send-slides/owning-the-story.html</link>
+      <author>Martin Fowler</author>
+      <pubDate>Thu, 17 Dec 2026 14:36:00 +0000</pubDate>
+      <description>Sumeet Gayathri Moghe argues that AI tools produce better slides and visuals when given a tightly written narrative or script as a specification, rather than being prompted to generate everything from scratch. Without that discipline, AI outputs generic, verbose slides. The key takeaway for practitioners: treating AI as a downstream design executor — not a co-author — yields higher-quality results.</description>
+      <guid isPermaLink="true">https://martinfowler.com/articles/never-send-slides/owning-the-story.html</guid>
+    </item>
     <item>
       <title>Datasette Enrichments (Datasette Advent Day 16)</title>
       <link>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</link>
