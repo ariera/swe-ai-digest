@@ -6,9 +6,25 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:00:24 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>(no title)</title>
+      <link>https://bsky.app/profile/nodeland.dev/post/3n4v4zpc7472l</link>
+      <author>Matteo Collina</author>
+      <pubDate>Thu, 17 Dec 2026 18:42:00 +0000</pubDate>
+      <description>Matteo Collina highlights that the "security gap" — the time between an AI lab disclosing a vulnerability and independent researchers independently discovering it — has narrowed to just 24 hours. This effectively makes any vulnerability public almost immediately upon disclosure, raising urgent security concerns for software engineers who depend on AI lab infrastructure and timely patch cycles.</description>
+      <guid isPermaLink="true">https://bsky.app/profile/nodeland.dev/post/3n4v4zpc7472l</guid>
+    </item>
+    <item>
+      <title>The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models?</title>
+      <link>https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Thu, 17 Dec 2026 18:28:36 +0000</pubDate>
+      <description>Gergely Orosz argues that Anthropic and Microsoft are actively lobbying for US legislation—specifically the TRACE bill and similar measures—that would impose KYC requirements and regulatory approval gates on open AI models, effectively protecting closed-model incumbents from Chinese open-source competition. Data from OpenRouter and Vercel shows open models have rapidly captured ~31% of AI spend, threatening companies like Anthropic. For software engineers, this regulatory push could significantly restrict access to cost-effective open models and reshape the AI tooling landscape.</description>
+      <guid isPermaLink="true">https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/</guid>
+    </item>
     <item>
       <title>Owning the story and outsourcing visuals to AI</title>
       <link>https://martinfowler.com/articles/never-send-slides/owning-the-story.html</link>
