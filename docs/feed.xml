@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:00:16 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Quoting Gilad Edelman</title>
+      <link>https://simonwillison.net/2026/Dec/18/gilad-edelman/</link>
+      <author>Simon Willison</author>
+      <pubDate>Fri, 18 Dec 2026 00:27:27 +0000</pubDate>
+      <description>Simon Willison quotes Gilad Edelman's argument that AI-generated writing (via tools like ChatGPT) is undermining the literary industry by disadvantaging authentic writers and eroding reader trust in publishers. The piece frames generative AI misuse as a credibility crisis for literary gatekeepers — a dynamic that parallels broader concerns about AI-generated content devaluing human skill in other creative and professional domains.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/gilad-edelman/</guid>
+    </item>
     <item>
       <title>(no title)</title>
       <link>https://bsky.app/profile/nodeland.dev/post/3n4v4zpc7472l</link>
