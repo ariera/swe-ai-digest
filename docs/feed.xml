@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:00:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:00:19 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>(no title)</title>
+      <link>https://bsky.app/profile/nodeland.dev/post/3n4xhqjfhdf2z</link>
+      <author>Matteo Collina</author>
+      <pubDate>Fri, 18 Dec 2026 16:59:00 +0000</pubDate>
+      <description>Node.js maintainer Matteo Collina notes that 2026 saw the project swing from a community petition to ban AI-assisted contributions to actively thriving on them — all within a single year. This arc illustrates how rapidly open-source communities are shifting their stance on AI-generated code, a tension directly relevant to engineers navigating contribution standards and code-review norms.</description>
+      <guid isPermaLink="true">https://bsky.app/profile/nodeland.dev/post/3n4xhqjfhdf2z</guid>
+    </item>
     <item>
       <title>Quoting Hang Xu</title>
       <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
