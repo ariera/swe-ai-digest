@@ -6,9 +6,25 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:19 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Quoting Hang Xu</title>
+      <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
+      <author>Simon Willison</author>
+      <pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
+      <description>Hang Xu argues that AI design and coding tools invert the traditional build process: instead of starting with an MVP and adding complexity, AI generates broad, complex outputs that practitioners must then pare back. This reframes the designer/engineer's role from creator to curator — selecting what to remove rather than what to build, a shift with significant implications for how software is scoped and delivered with coding agents.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/hang-xu/</guid>
+    </item>
+    <item>
+      <title>llm-openai-via-codex 0.1a1</title>
+      <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
+      <author>Simon Willison</author>
+      <pubDate>Fri, 18 Dec 2026 07:10:13 +0000</pubDate>
+      <description>Simon Willison releases an updated plugin (llm-openai-via-codex 0.1a1) that enables access to OpenAI models through an existing Codex/ChatGPT session, billing usage to the user's current subscription. The update restores compatibility with recent LLM releases, offering engineers a way to integrate OpenAI models into the LLM CLI tool without separate API billing.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</guid>
+    </item>
     <item>
       <title>Quoting Gilad Edelman</title>
       <link>https://simonwillison.net/2026/Dec/18/gilad-edelman/</link>
