@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:00:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:00:16 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Quoting Maciej Cegłowski</title>
+      <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
+      <author>Simon Willison</author>
+      <pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
+      <description>Maciej Cegłowski observes a sharp experiential divide at an AI summit: practitioners who used AI coding assistants hands-on viewed AI as transformative, while humanities/social-science participants dismissed it as overhyped. This highlights how direct experience with AI coding tools shapes professional opinion, a tension software engineers should recognise when evaluating AI skepticism versus enthusiasm in broader discourse.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</guid>
+    </item>
     <item>
       <title>(no title)</title>
       <link>https://bsky.app/profile/nodeland.dev/post/3n4xhqjfhdf2z</link>
