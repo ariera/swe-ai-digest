@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:00:20 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Fragments: December 21</title>
+      <link>https://martinfowler.com/fragments/2026-12-21.html</link>
+      <author>Martin Fowler</author>
+      <pubDate>Mon, 21 Dec 2026 20:38:00 +0000</pubDate>
+      <description>Fowler shares practitioner notes from a Thoughtworks retreat, covering AI's impact on workforce composition (junior/senior roles vs. mid-level engineers), anti-patterns in agentic development (don't review all agent-generated code, avoid reusing harnesses or libraries, prefer computational over inferential systems), and the emerging "Hyper-Agentic Engineering" model where agents handle execution while humans direct and verify. He argues agents amplify ability over experience, raising urgent questions about how to train judgment without traditional coding tasks.</description>
+      <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-21.html</guid>
+    </item>
     <item>
       <title>(no title)</title>
       <link>https://bsky.app/profile/nodeland.dev/post/3n56z565rkr25</link>
