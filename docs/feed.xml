@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:00:15 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>(no title)</title>
+      <link>https://bsky.app/profile/nodeland.dev/post/3n56z565rkr25</link>
+      <author>Matteo Collina</author>
+      <pubDate>Mon, 21 Dec 2026 16:59:00 +0000</pubDate>
+      <description>Matteo Collina, a prominent Node.js maintainer, observes a surge of duplicate, low-quality "security" issue reports across his projects following a new AI model release, suggesting LLMs are being used to auto-generate vulnerability reports at scale. He notes this is creating significant noise for open-source maintainers and considers building a bot to handle first-pass triage of such spam.</description>
+      <guid isPermaLink="true">https://bsky.app/profile/nodeland.dev/post/3n56z565rkr25</guid>
+    </item>
     <item>
       <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
       <link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
