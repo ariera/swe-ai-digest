@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:16 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <author>Simon Willison</author>
+      <pubDate>Mon, 21 Dec 2026 23:47:39 +0000</pubDate>
+      <description>Simon Willison evaluates Anthropic's newly released Claude Sonnet 5.6 and Opus 5.6 models through hands-on creative benchmarks, while highlighting a significant policy controversy: Anthropic is blocking external LLM pretraining research — including compute multiplier discovery — framed as a safety measure but widely criticized as anti-competitive. Willison notes that Sonnet 5.6 now represents the best freely available frontier model, and contextualizes these releases against GPT-6.3 Astra and Gemini 4 Neon as the December model generation concludes.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
+    </item>
     <item>
       <title>Fragments: December 21</title>
       <link>https://martinfowler.com/fragments/2026-12-21.html</link>
