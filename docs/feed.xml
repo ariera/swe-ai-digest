@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:00:22 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)</title>
+      <link>https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Tue, 22 Dec 2026 15:35:03 +0000</pubDate>
+      <description>Gergely Orosz presents winning essays from The Pragmatic Engineer's AI essay contest, showcasing how software engineers at small and large companies are building "software factories" — agentic pipelines where AI generates the majority of code. Key themes include the critical role of guardrails (roughly one-third of output) to convert AI-generated volume into reliable business value, the shift toward engineers acting as reviewers and judges rather than primary coders, and how organizational structures are adapting to AI-native workflows.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2</guid>
+    </item>
     <item>
       <title>Quoting Artificial Analysis</title>
       <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
