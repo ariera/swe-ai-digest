@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:00:21 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Quoting Boris Cherny</title>
+      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
+      <author>Simon Willison</author>
+      <pubDate>Wed, 23 Dec 2026 10:29:47 +0000</pubDate>
+      <description>Boris Cherny, head of the Claude Code team at Anthropic, reports that AI-written code has gone from low single digits to nearly 100% of merged code in roughly 15 months. He also notes that AI-accelerated development has collapsed roadmap timelines so dramatically that long-term planning has been abandoned entirely in favor of rapid iteration — a striking signal of how AI is reshaping engineering team workflows and planning practices.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/boris-cherny/</guid>
+    </item>
     <item>
       <title>datasette-export-database 0.3a3</title>
       <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
