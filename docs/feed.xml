@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:00:18 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>The Pragmatic Engineer in 2026</title>
+      <link>https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Wed, 23 Dec 2026 13:02:41 +0000</pubDate>
+      <description>Gergely Orosz reflects on 2026 as a transformative year in which AI agents became more capable than many predicted, fundamentally reshaping software engineering: manual coding declined, code reviews became increasingly optional, and "software factories" emerged as a new paradigm. Key themes include AI agents slowing teams down through regressions, Meta restructuring its engineering org around AI, and the industry grappling with AI spending and open-model migration. The article signals that established best practices for this new engineering era have yet to crystallize.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026</guid>
+    </item>
     <item>
       <title>Quoting Boris Cherny</title>
       <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
