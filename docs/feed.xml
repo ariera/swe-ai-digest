@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:00:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:00:20 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Datasette Edit (Datasette Advent Day 23)</title>
+      <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
+      <author>Simon Willison</author>
+      <pubDate>Wed, 23 Dec 2026 23:55:15 +0000</pubDate>
+      <description>Simon Willison introduces Datasette Edit, a browser-based SQLite editor built on WebAssembly/Pyodide that optionally integrates an AI agent backend via OpenRouter for data exploration and cleaning. The AI-powered features are driven by a "Datasette Agent," making this relevant to engineers interested in how agentic AI tooling is being embedded directly into data workflows running entirely client-side.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/datasette-edit/</guid>
+    </item>
     <item>
       <title>(no title)</title>
       <link>https://bsky.app/profile/nodeland.dev/post/3n5e233cdek2c</link>
