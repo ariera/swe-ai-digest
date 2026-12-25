@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:23 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
+      <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
+      <author>Simon Willison</author>
+      <pubDate>Fri, 25 Dec 2026 11:31:54 +0000</pubDate>
+      <description>Simon Willison demonstrates his end-to-end workflow for building and releasing a Datasette plugin, noting the use of Claude Code as part of the process. While the focus is primarily on tooling and packaging (cookiecutter, GitHub Actions, PyPI), the mention of AI assistance situates it within the growing pattern of practitioners integrating LLM-based coding tools into everyday development workflows.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</guid>
+    </item>
     <item>
       <title>Datasette Edit (Datasette Advent Day 23)</title>
       <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
