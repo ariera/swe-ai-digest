@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:00:25 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>(no title)</title>
+      <link>https://bsky.app/profile/nodeland.dev/post/3n5j2yuuoat25</link>
+      <author>Matteo Collina</author>
+      <pubDate>Fri, 25 Dec 2026 16:59:00 +0000</pubDate>
+      <description>Matteo Collina observes that AI frequently hallucinates in security contexts — producing unreliable vulnerability reports and triage outputs — wasting significant compute. Despite this noise, he notes a net positive: the process is surfacing real, pre-existing vulnerabilities and driving meaningful security improvements in software.</description>
+      <guid isPermaLink="true">https://bsky.app/profile/nodeland.dev/post/3n5j2yuuoat25</guid>
+    </item>
     <item>
       <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
       <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
