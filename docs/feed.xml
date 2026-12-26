@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:00:20 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Quoting Sholto Douglas, Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
+      <author>Simon Willison</author>
+      <pubDate>Sat, 26 Dec 2026 05:10:47 +0000</pubDate>
+      <description>An Anthropic researcher acknowledges that Claude Opus 5.6, while the most capable model available, is hampered by excessive over-compliance with guardrails — a recognized internal productivity bottleneck. The practical workaround is to periodically audit and clear self-imposed rules the model generates. This is a candid, firsthand signal about a real limitation affecting AI-assisted workflows.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/26/sholto-douglas/</guid>
+    </item>
     <item>
       <title>(no title)</title>
       <link>https://bsky.app/profile/nodeland.dev/post/3n5j2yuuoat25</link>
