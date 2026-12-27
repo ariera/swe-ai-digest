@@ -6,9 +6,25 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:00:21 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+      <author>Simon Willison</author>
+      <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
+      <description>Simon Willison highlights Armin Ronacher's end-of-year reflection on agentic engineering, focusing on the risk that experienced engineers skeptical of AI are opting out of the conversation precisely when their voices are most needed. Ronacher warns of a looming labor reconfiguration across open-source communities (Python, Rust, JavaScript) and raises concerns about LLMs trained on open data while the ecosystem closes around early-mover companies. The piece urges practitioners to engage critically rather than disengage.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</guid>
+    </item>
+    <item>
+      <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
+      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+      <author>Simon Willison</author>
+      <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
+      <description>Simon Willison observes that coding agents have fundamentally changed his relationship with technical debt: refactoring tasks that once required costly trade-offs can now be delegated to an agent as a low-effort "side quest." This suggests AI agents may shift the economics of software maintenance, lowering the threshold at which engineers choose to refactor rather than defer cleanup.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/hn-51072289/</guid>
+    </item>
     <item>
       <title>Endings and Beginnings</title>
       <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
