@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:00:17 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Datasette video advent calendar retrospective</title>
+      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+      <author>Simon Willison</author>
+      <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
+      <description>Simon Willison details how he used AI coding agents (GPT-6.3 Astra and Claude Opus 5.6) to edit video files via ffmpeg, generate annotated transcripts from subtitles and video frames, and even recover a crashed recording session — all within long-running agentic chat sessions. He finds that AI-driven video editing matched or slightly exceeded his own manual edits, and that prompting agents with accumulated context across multiple sessions reduced repetitive instruction. The retrospective offers a practical, workflow-level account of delegating media production tasks to coding agents, relevant to engineers exploring agentic tool use beyond code generation.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</guid>
+    </item>
     <item>
       <title>GitHub alternatives for the "AI era"</title>
       <link>https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/</link>
