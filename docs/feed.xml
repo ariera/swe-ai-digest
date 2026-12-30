@@ -6,9 +6,25 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:00:25 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Jarvis</title>
+      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+      <author>Simon Willison</author>
+      <pubDate>Wed, 30 Dec 2026 01:28:11 +0000</pubDate>
+      <description>Simon Willison demonstrates a personal AI workflow using OpenAI's Skydive for voice control of Bambu Studio on macOS, enabling him to verbally describe a 3D object and have it modeled and sent to a printer automatically. This showcases a practical, end-to-end agentic AI pipeline that bridges natural language input with physical output — a concrete example of AI tools augmenting creative and maker workflows.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/jarvis/</guid>
+    </item>
+    <item>
+      <title>Quoting Amos Wenger</title>
+      <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
+      <author>Simon Willison</author>
+      <pubDate>Wed, 30 Dec 2026 01:19:23 +0000</pubDate>
+      <description>Amos Wenger argues that AI-assisted coding represents a meaningful shift in developer identity — away from "artisanal" hand-writing of code and toward higher-level invention and agency. For software engineers, it frames the AI tooling debate not as a productivity question but as a philosophical one about what kind of practitioner they want to be.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/amos-wenger/</guid>
+    </item>
     <item>
       <title>Datasette video advent calendar retrospective</title>
       <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
