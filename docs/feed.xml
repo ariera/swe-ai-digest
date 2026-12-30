@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:00:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:00:18 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>How is AI changing the way we build software? Essays from software engineers</title>
+      <link>https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Wed, 30 Dec 2026 13:10:22 +0000</pubDate>
+      <description>Gergely Orosz curates ~80 practitioner essays on how AI has reshaped software engineering as of 2026, surfacing recurring themes: AI agents dominating workflows, blurred team roles (PMs prototyping, designers committing code), accelerating output metrics (PRs, deploys), and AI-driven career shifts. The collection offers a broad, ground-level view of how engineers across company sizes and roles are adapting to—and grappling with—the agentic era.</description>
+      <guid isPermaLink="true">https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/</guid>
+    </item>
     <item>
       <title>Quoting Helen Toner</title>
       <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
