@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:00:17 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Creating your own luck in the tech industry with swyx</title>
+      <link>https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech</link>
+      <author>Gergely Orosz</author>
+      <pubDate>Wed, 30 Dec 2026 16:11:37 +0000</pubDate>
+      <description>Swyx (Shawn Wang), co-founder of the AI Engineer conference, discusses how he identified AI Engineering as a decade-long trend in 2023, invested $40K in the ai.engineer domain, and built the world's largest AI developer conference around that conviction. The episode also touches on his "Rise of the AI Engineer" thesis and his view that human-authored public learning may become a differentiator in an AI-saturated content landscape. Relevant for engineers thinking about career positioning as AI reshapes the profession.</description>
+      <guid isPermaLink="true">https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech</guid>
+    </item>
     <item>
       <title>How is AI changing the way we build software? Essays from software engineers</title>
       <link>https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/</link>
