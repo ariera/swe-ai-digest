@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:00:25 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Agents Don’t Hallucinate</title>
+      <link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
+      <author>Armin Ronacher</author>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Armin Ronacher argues that "hallucinations" are largely a non-issue in agentic loops because iterative tool calls and error feedback allow LLMs to self-correct — wrong guesses narrow the search space rather than derail the task. He demonstrates this with Claude Opus 5.6 reverse-engineering a novel programming language from a binary alone. For software engineers, this reframes LLM limitations: the key enabler is rich, actionable error messages, and the same capability that makes agents powerful also makes them effective at probing proprietary systems.</description>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</guid>
+    </item>
     <item>
       <title>Grok 5 and River-1-Base</title>
       <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
