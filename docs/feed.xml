@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:23 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>Grok 5 and River-1-Base</title>
+      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+      <author>Simon Willison</author>
+      <pubDate>Thu, 31 Dec 2026 23:33:36 +0000</pubDate>
+      <description>Simon Willison covers two year-end model releases: Grok 5, a 1.8T-parameter closed model from SpaceX Super Intelligence trained on 220,000 GPUs in 11 days, and River-1-Base, a 2.66T-parameter open-weight model built by a 4-person team in ~60 days for ~$7.5M. Willison highlights the unusual transparency both labs provided around training compute, infrastructure, and power usage — data points rarely shared by frontier labs.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
+    </item>
     <item>
       <title>Creating your own luck in the tech industry with swyx</title>
       <link>https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech</link>
