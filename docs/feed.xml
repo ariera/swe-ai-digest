@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:00:20 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <author>Simon Willison</author>
+      <pubDate>Fri, 01 Jan 2027 23:58:18 +0000</pubDate>
+      <description>Simon Willison's annual LLM retrospective argues that 2026 marked a fundamental transformation of software engineering, driven by "agent-class" and "imagination-class" models capable of autonomously driving tools in a loop to build complex software. He traces the emergence of coding agents as reliable daily drivers, the split between developers who embrace AI-assisted output and those who mourn the craft of writing code, and the business dynamics — led by Anthropic's Claude Code — that made code the killer app for LLMs. For software engineers, the piece offers a sweeping framework for understanding how agentic AI reshaped professional identity, tooling, and organizational spending in a single year.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+    </item>
     <item>
       <title>Agents Don’t Hallucinate</title>
       <link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
