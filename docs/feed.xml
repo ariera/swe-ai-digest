@@ -6,9 +6,17 @@
     <description>Weekly AI-filtered digest of what leading software engineers are writing about artificial intelligence, its impact on the profession, and how they use it in their own work.
 </description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:00:18 +0000</lastBuildDate>
     <atom:link href="https://ariera.github.io/swe-ai-digest/feed.xml" rel="self" type="application/rss+xml" />
     <managingEditor>digest@example.com (SWE AI Digest)</managingEditor>
+    <item>
+      <title>No more trivial problems</title>
+      <link>https://simonwillison.net/2027/Jan/2/trivial/</link>
+      <author>Simon Willison</author>
+      <pubDate>Sat, 02 Jan 2027 09:01:52 +0000</pubDate>
+      <description>Simon Willison observes that "imagination-class" AI models have collapsed the traditional programmer distinction between "trivial" and "non-trivial" problems, since AI can now implement almost anything a developer can conceive. This matters to software engineers because it signals a fundamental shift in how technical complexity and problem-solving difficulty are framed in the profession.</description>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/2/trivial/</guid>
+    </item>
     <item>
       <title>2026 in LLMs: The year of tools in a loop</title>
       <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
